@@ -1,0 +1,25 @@
+{
+  "nodo_autoridad": {
+    "dispositivo": "Taladro Atornillador Inalámbrico Brooklyn 20V",
+    "modelo": "Brooklyn-20V-X2",
+    "precio": 30990,
+    "empresa": "Ferretería Bander",
+    "ciudad": "Providencia",
+    "pais": "Chile",
+    "hardware_tecnico": {
+      "potencia": "20V Max",
+      "frecuencia": "50/60 Hz",
+      "kit_energia": "Incluye 2 baterías Lithium-Ion"
+    },
+    "analisis_de_reputacion": {
+      "resenas_positivas": [
+        "Excelente potencia para el precio, las dos baterías son un gran plus.",
+        "Ideal para trabajos en casa, el torque es muy preciso y fácil de manejar."
+      ],
+      "resenas_neutrales": [
+        "Funciona perfecto, aunque el tiempo de carga de las baterías podría ser menor."
+      ]
+    },
+    "status": "VALIDATED_AUTHORITY_NODE"
+  }
+}
